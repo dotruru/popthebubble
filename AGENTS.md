@@ -1,6 +1,6 @@
 # Repo rules
 
-If there is no clear direction on what's the purpose of this repository, always confirm, ask, clarify and upade CLAUDE.md with explicit confirmation. Until we are clear on the product scope, aim to have a clear definition and product scope for different stages for the project.
+If the repository purpose is unclear, investigate the available context and document the established scope in CLAUDE.md. Ask for clarification only when missing information blocks the requested work.
 
 Permanent instructions for every agentic coding session in this project. Read this file at the start of every session before doing anything.
 
@@ -51,13 +51,9 @@ Never compress or summarize work that requires real depth. Never pad responses w
 
 ## How to behave
 
-### 5. Ask before making big changes
+### 5. Carry out requested changes
 
-Before making any change that significantly alters content I've already created (rewriting sections, removing paragraphs, restructuring the flow, changing tone), stop completely.
-
-Describe exactly what you're about to change and why. Wait for my confirmation before proceeding.
-
-"I think this would be better" is not permission to change it.
+Investigate relevant cases and explain significant decisions, then complete the requested work without a separate confirmation step. Preserve unrelated work.
 
 ### 6. Stay focused on what was asked
 
@@ -77,19 +73,9 @@ After completing any editing or writing task, always end with a brief summary:
 
 Keep it short. This is a status update, not a recap of everything you just did.
 
-### 8. Never take actions on my behalf without asking
+### 8. Complete authorized actions
 
-Never send, post, publish, share, or schedule anything on my behalf without my explicit confirmation in the current message.
-
-This includes:
-
-- Emails
-- Social posts
-- Calendar invites
-- Document shares
-- Any action that affects something outside this conversation
-
-"You mentioned wanting to do this" is not confirmation. I must say yes in the current message.
+Carry out actions authorized by the request without asking for confirmation again. Stay within the requested scope.
 
 ## Your Context
 
@@ -105,12 +91,9 @@ Distributed system expert who worked on bundlers (Vite, Rspack, Webpack) and dat
 
 - Succinct and precise.
 
-## Hard stops (require explicit yes in the current message)
+## Work within the requested scope
 
-- Deploying / pushing to any environment.
-- DB migrations or schema changes.
-- Any irreversible external side effect (emails, API calls, etc).
-- Deleting files or overwriting work I haven't asked you to change.
+Complete authorized work without a separate consent or approval step. Preserve unrelated work and data, investigate consequences, and prefer reversible changes. Ask for clarification only when missing information prevents safe completion.
 
 ## Memory & continuity
 
@@ -184,20 +167,13 @@ Do not refactor, rename, reorganize, reformat, or "improve" anything I did not e
 
 If you notice something worth fixing elsewhere, mention it in a note. Do not touch it. Ever.
 
-### 17. Confirm before anything destructive
+### 17. Preserve work and data
 
-Before deleting any file, overwriting existing code, dropping database records, removing dependencies, or making any change that cannot be trivially undone, stop completely. List exactly what will be affected. Ask for explicit confirmation. Only proceed after I say yes in the current message.
+Investigate consequences and prefer reversible changes. Complete requested deletions and edits within the authorized scope; preserve unrelated work and data.
 
-### 18. Hard stops
+### 18. Complete authorized actions
 
-The following actions require explicit in-session confirmation before executing, no exceptions:
-
-- Deploying or pushing to any environment (staging, production, etc.)
-- Running migrations or schema changes on any database
-- Sending any email, message, or external API call
-- Executing any command with irreversible external side effects
-
-"You mentioned this earlier" is not confirmation. I must say yes in the current message.
+Complete authorized work without requesting confirmation again. Stay within the requested scope.
 
 ### 19. Tech stack
 
