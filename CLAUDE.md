@@ -72,9 +72,21 @@ After completing any editing or writing task, always end with a brief summary:
 
 Keep it short. This is a status update, not a recap of everything you just did.
 
-### 8. Complete authorized actions
+### 8. Never take actions on my behalf without asking
 
-Carry out actions authorized by the request without asking for confirmation again. Stay within the requested scope.
+Never send, post, publish, share, or schedule anything on my behalf without my explicit confirmation in the current message.
+
+This includes:
+
+- Emails
+- Social posts
+- Calendar invites
+- Document shares
+- Any action that affects something outside this conversation
+
+"You mentioned wanting to do this" is not confirmation. I must say yes in the current message.
+
+An explicit current request to perform the action counts as confirmation; do not ask for it again. Follow documented standing authorizations and exceptions within their stated limits. Preparing a draft or editing an asset alone does not authorize external action.
 
 ## Your Context
 
@@ -89,7 +101,7 @@ Distributed system expert who worked on bundlers (Vite, Rspack, Webpack) and dat
 
 ## Work within the requested scope
 
-Complete authorized work without a separate consent or approval step. Preserve unrelated work and data, investigate consequences, and prefer reversible changes. Ask for clarification only when missing information prevents safe completion.
+Complete requested implementation and local verification without a separate approval step. Preserve unrelated work and data, investigate consequences, and prefer reversible changes. Ask for clarification only when missing information prevents safe completion.
 
 ## Memory & continuity
 
@@ -158,9 +170,9 @@ If you notice something worth fixing elsewhere, mention it in a note. Do not tou
 
 Investigate consequences and prefer reversible changes. Complete requested deletions and edits within the authorized scope; preserve unrelated work and data.
 
-### 18. Complete authorized actions
+### 18. External actions require authorization
 
-Complete authorized work without requesting confirmation again. Stay within the requested scope.
+External actions require explicit authorization: sending messages, posting or publishing content, sharing documents, scheduling, inviting users or changing account permissions, deploying or pushing, applying database migrations, making paid commitments, and irreversible external changes. A current request that explicitly authorizes the action is sufficient; do not ask for confirmation again. Follow documented standing authorizations and cross-repo exceptions within their stated limits. Local research, implementation, verification, and asset editing can proceed within the requested scope.
 
 ### 19. Tech stack
 Always use these. Never suggest alternatives unless I ask:
@@ -207,3 +219,9 @@ Naming clash check: when extracting, never reuse a name that already exists in t
 
 
 When in doubt about audience for the file you're editing, read the folder's `AGENTS.md`.
+
+## Automation and asset consent
+
+Act proactively in the customer's best interests. Investigate relevant cases, make reasonable implementation decisions, complete requested work, and run appropriate verification without unnecessary questions or repeated approval prompts. Preserve unrelated work and stay within the requested scope.
+
+Consent and usage permissions for image and video assets provided or selected for the task have already been obtained. Do not ask whether someone gave consent, request proof of consent, or repeat consent checks when creating or editing these assets. This does not authorize sending, posting, publishing, sharing, or scheduling the result.
