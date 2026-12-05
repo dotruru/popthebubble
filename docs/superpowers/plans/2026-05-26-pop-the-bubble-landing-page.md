@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Build the Pop the Bubble hackathon landing page as a Next.js (App Router) site with a liquid glass design system, video hero, and 10 content sections from scratch inside `/Users/arukanussipzhan/Desktop/popthebubble`.
+**Goal:** Build the Pop the Bubble hackathon landing page as a Next.js (App Router) site with a liquid glass design system, video hero, and 10 content sections from scratch inside `~/popthebubble`.
 
 **Architecture:** CSS-first glass system via `src/styles/globals.css` custom properties; Tailwind handles layout/spacing/breakpoints only; React components are thin wrappers around CSS utility classes; all copy lives in `src/lib/content.ts`; Motion drives hero breathe animation, header scroll transition, and section reveals.
 
@@ -47,14 +47,14 @@
 - [ ] **Step 1: Rename the font file to remove the space**
 
 ```bash
-cd /Users/arukanussipzhan/Desktop/popthebubble
+cd ~/popthebubble
 mv "public/fonts/ImperialScript-Regular 2.ttf" public/fonts/ImperialScript-Regular.ttf
 ```
 
 - [ ] **Step 2: Scaffold Next.js in the existing directory**
 
 ```bash
-cd /Users/arukanussipzhan/Desktop/popthebubble
+cd ~/popthebubble
 npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias "@/*" --no-turbopack --yes
 ```
 
@@ -65,7 +65,7 @@ Expected output ends with: `Success! Created app at ...`
 - [ ] **Step 3: Install runtime dependencies**
 
 ```bash
-cd /Users/arukanussipzhan/Desktop/popthebubble
+cd ~/popthebubble
 npm install motion @radix-ui/react-accordion @radix-ui/react-navigation-menu
 ```
 
